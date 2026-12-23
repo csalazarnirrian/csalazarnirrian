@@ -1,18 +1,13 @@
 
----
-
-
-
-
 ## ¡Hola!  Soy Cynthia Salazar👋
 
-**Desarrolladora Backend Junior / Trainee & Analista QA** Enfocada en el desarrollo de APIs REST, arquitectura limpia, validación de datos y aseguramiento de calidad de software.
+**Analista QA Tester Junior / Trainee** con base técnica en desarrollo de web, validación de datos, consultas SQL y aseguramiento de calidad de software.
 
 - 🌱 Actualmente cursando el **Diplomado en Programación con Python y Entornos Linux** (AIEP/SENCE).
-- :mortar_board: Certificada como **Desarrolladora Full Stack Java** (Skillnest/Banco de Chile).
-- :mag: Base técnica orientada tanto al **Desarrollo Backend** y al **Aseguramiento de calidad (QA Manual)**, validación de reglas de negocio e integridad en bases de datos.
+- :mortar_board: Certificada en **Desarrollado Full Stack Java** (Skillnest/Banco de Chile) conocimiento que aplico para comprender la lógica Backend, arquitectura MVC y flujos de datos al diseñar pruebas.
+- :mag: Enfocada en **QA Manual**, validación de reglas de negocio, pruebas funcionales e integridad en bases de datos relacionales.
 - :handshake: +6 años de experiencia operando plataformas corporativas(**Jira y Oracle Siebel CRM**), aportando análisis de incidencias, orden documental y comunicación efectiva.
-- :round_pushpin: Ubicada en **Región de La Araucanía, Chile** -Disponible para modalidades **Remota e Híbrida**
+- :round_pushpin: Ubicada en **Región de La Araucanía, Chile** - Disponible para modalidades **Remota e Híbrida**
 ---
 #### :hammer_and_wrench: Stack Tecnológico y Herramientas
 
@@ -29,7 +24,7 @@
 ![Static Badge](https://img.shields.io/badge/SQL-025E8C)
 ![Static Badge](https://img.shields.io/badge/Linux-white?logo=Linux&logoColor=FCC624)
 
-**QA Manual, Control de versiones & Gestiones:**
+**QA Manual, Control de versiones & Gestión:**
 
 ![Static Badge](https://img.shields.io/badge/Jira-E6F0FF?logo=Jira&logoColor=0052CC)
 ![Static Badge](https://img.shields.io/badge/Git-2B3A42?logo=Git&logoColor=F03C2E)
